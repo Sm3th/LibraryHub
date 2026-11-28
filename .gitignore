@@ -35,3 +35,6 @@ Thumbs.db
 # Logs
 *.log
 flask_test*.log
+
+# Keep the example env file
+!.env.example
